@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dillon Drobena — Desktop</title>
+  <meta name="description" content="Dillon Drobena's portfolio, served as a Windows 98 desktop. Double-click an icon to explore." />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- BOOT SPLASH (Windows 98 startup style) -->
+  <div id="boot" class="boot" role="status" aria-label="Starting up">
+    <div class="boot__panel">
+      <div class="boot__logo" aria-hidden="true"></div>
+      <div class="boot__wordmark">
+        <span class="boot__micro">Dillon&nbsp;Drobena</span>
+        <span class="boot__brand">Windows&nbsp;<b>98</b></span>
+      </div>
+    </div>
+    <div class="boot__loader" aria-hidden="true"><i></i></div>
+    <p class="boot__hint">click anywhere to skip</p>
+  </div>
+
+  <!-- DESKTOP -->
+  <main id="desktop" aria-label="Desktop">
+    <!-- Desktop icons -->
+    <ul id="icons" class="icons" aria-label="Desktop icons">
+      <li><button class="icon" data-window="about" aria-label="Open About Me">
+        <span class="icon__img">
+          <svg viewBox="0 0 32 32" width="34" height="34" shape-rendering="crispEdges">
+            <rect x="4" y="5" width="24" height="17" fill="#c0c0c0" stroke="#000"/>
+            <rect x="6" y="7" width="20" height="13" fill="#008080"/>
+            <rect x="11" y="22" width="10" height="3" fill="#c0c0c0" stroke="#000"/>
+            <rect x="8" y="25" width="16" height="3" fill="#c0c0c0" stroke="#000"/>
+            <rect x="8" y="9" width="7" height="2" fill="#fff"/><rect x="8" y="13" width="11" height="2" fill="#fff"/>
+          </svg>
+        </span><span class="icon__label">About Me</span>
+      </button></li>
+
+      <li><button class="icon" data-window="work" aria-label="Open Projects">
+        <span class="icon__img">
+          <svg viewBox="0 0 32 32" width="34" height="34" shape-rendering="crispEdges">
+            <rect x="3" y="9" width="26" height="18" fill="#f5c542" stroke="#000"/>
+            <path d="M3 9 L3 7 L13 7 L15 9 Z" fill="#f5c542" stroke="#000"/>
+            <rect x="3" y="12" width="26" height="2" fill="#fff" opacity=".6"/>
+          </svg>
+        </span><span class="icon__label">Projects</span>
+      </button></li>
+
+      <li><button class="icon" data-window="stack" aria-label="Open Tech Stack">
+        <span class="icon__img">
+          <svg viewBox="0 0 32 32" width="34" height="34" shape-rendering="crispEdges">
+            <rect x="4" y="11" width="24" height="14" fill="#c0c0c0" stroke="#000"/>
+            <rect x="11" y="8" width="10" height="4" fill="#808080" stroke="#000"/>
+            <rect x="7" y="14" width="4" height="8" fill="#0a3a8a"/><rect x="14" y="14" width="4" height="8" fill="#0a8a3a"/><rect x="21" y="14" width="4" height="8" fill="#c5512b"/>
+          </svg>
+        </span><span class="icon__label">Tech Stack</span>
+      </button></li>
+
+      <li><button class="icon" data-window="contact" aria-label="Open Contact">
+        <span class="icon__img">
+          <svg viewBox="0 0 32 32" width="34" height="34" shape-rendering="crispEdges">
+            <rect x="4" y="8" width="24" height="16" fill="#fff" stroke="#000"/>
+            <path d="M4 8 L16 18 L28 8" fill="none" stroke="#000"/>
+            <path d="M4 24 L13 15 M28 24 L19 15" stroke="#000" fill="none"/>
+          </svg>
+        </span><span class="icon__label">Contact</span>
+      </button></li>
+
+      <li><button class="icon" data-pdf="assets/Dillon_Drobena_Resume.pdf" aria-label="Open Résumé PDF">
+        <span class="icon__img">
+          <svg viewBox="0 0 32 32" width="34" height="34" shape-rendering="crispEdges">
+            <path d="M8 4 H21 L26 9 V28 H8 Z" fill="#fff" stroke="#000"/>
+            <path d="M21 4 V9 H26" fill="#e0e0e0" stroke="#000"/>
+            <rect x="11" y="13" width="11" height="2" fill="#000080"/><rect x="11" y="17" width="11" height="2" fill="#808080"/><rect x="11" y="21" width="8" height="2" fill="#808080"/>
+          </svg>
+        </span><span class="icon__label">Résumé.pdf</span>
+      </button></li>
+
+      <li><button class="icon" data-link="https://github.com/dillondrobena" aria-label="Open GitHub (external)">
+        <span class="icon__img icon__img--shortcut">
+          <svg viewBox="0 0 32 32" width="34" height="34"><circle cx="16" cy="15" r="11" fill="#1084d0" stroke="#000"/><path d="M16 8a7 7 0 00-2.2 13.6c.35.06.48-.15.48-.34v-1.2c-1.95.42-2.36-.94-2.36-.94-.32-.8-.78-1.02-.78-1.02-.64-.43.05-.42.05-.42.7.05 1.07.72 1.07.72.63 1.07 1.64.76 2.04.58.06-.45.25-.76.45-.94-1.56-.18-3.2-.78-3.2-3.46 0-.76.27-1.39.72-1.88-.07-.18-.31-.9.07-1.87 0 0 .59-.19 1.92.72a6.7 6.7 0 013.5 0c1.33-.9 1.91-.72 1.91-.72.39.97.14 1.69.07 1.87.45.49.72 1.12.72 1.88 0 2.69-1.64 3.28-3.2 3.45.25.22.48.65.48 1.31v1.95c0 .19.13.41.49.34A7 7 0 0016 8z" fill="#fff"/></svg>
+        </span><span class="icon__label">GitHub</span>
+      </button></li>
+
+      <li><button class="icon" data-link="https://stackoverflow.com/users/3998639/dillon-drobena" aria-label="Open Stack Overflow (external)">
+        <span class="icon__img icon__img--shortcut">
+          <svg viewBox="0 0 32 32" width="34" height="34" shape-rendering="crispEdges"><rect x="6" y="5" width="20" height="22" fill="#e8e8e8" stroke="#000"/><rect x="20" y="9" width="2" height="9" fill="#bcbcbc"/><rect x="10" y="21" width="12" height="2" fill="#f48024"/><g fill="#f48024"><rect x="11" y="10" width="10" height="2" transform="rotate(22 16 11)"/><rect x="11" y="14" width="11" height="2" transform="rotate(11 16 15)"/><rect x="11" y="18" width="11" height="2"/></g></svg>
+        </span><span class="icon__label">Stack Overflow</span>
+      </button></li>
+
+      <li><button class="icon" data-link="https://www.nexrage.com/" aria-label="Open Nexrage (external)">
+        <span class="icon__img icon__img--shortcut">
+          <svg viewBox="0 0 32 32" width="34" height="34"><circle cx="16" cy="16" r="11" fill="#2f6f63" stroke="#000"/><path d="M5 16h22M16 5c3 3 4 7 4 11s-1 8-4 11c-3-3-4-7-4-11s1-8 4-11z" fill="none" stroke="#fff"/></svg>
+        </span><span class="icon__label">Nexrage</span>
+      </button></li>
+    </ul>
+
+    <!-- ================= WINDOWS ================= -->
+
+    <!-- About -->
+    <section class="window" id="win-about" data-title="About Me" data-w="500" hidden role="dialog" aria-label="About Me">
+      <div class="title">
+        <span class="title__name"><span class="title__ico">🖥️</span> About Me</span>
+        <span class="title__btns">
+          <button class="tb" data-act="min" aria-label="Minimize">_</button>
+          <button class="tb" data-act="max" aria-label="Maximize">▢</button>
+          <button class="tb tb--x" data-act="close" aria-label="Close">✕</button>
+        </span>
+      </div>
+      <div class="body">
+        <div class="about">
+          <img class="about__pic" src="assets/avatar.jpg" alt="Dillon Drobena" />
+          <div>
+            <p class="h">Dillon Drobena</p>
+            <p class="dim">Full-stack engineer &amp; startup cofounder · Dallas, TX · open to remote</p>
+          </div>
+        </div>
+        <hr class="sep" />
+        <p>I'm a software engineer in Dallas. I started out at Raytheon writing flight software for radar systems in C and C++, then left to co-found Nexrage Studios, where I've run the backend for the last six years.</p>
+        <p>Most of my work now is in TypeScript and Go: Next.js and React Native on the front, Postgres, microservices, and the occasional ML model behind them. I like building the whole thing rather than owning one layer of it. I held a security clearance at Raytheon, though it's long expired.</p>
+        <div class="field"><span class="led"></span> 10+ years experience · M.S. &amp; B.S. in Computer Science, UT Dallas</div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="window" id="win-work" data-title="Projects" data-w="560" hidden role="dialog" aria-label="Projects">
+      <div class="title">
+        <span class="title__name"><span class="title__ico">📁</span> Projects</span>
+        <span class="title__btns">
+          <button class="tb" data-act="min" aria-label="Minimize">_</button>
+          <button class="tb" data-act="max" aria-label="Maximize">▢</button>
+          <button class="tb tb--x" data-act="close" aria-label="Close">✕</button>
+        </span>
+      </div>
+      <div class="body">
+        <ul class="files">
+          <li class="file">
+            <p class="file__name">Identity Verification Platform</p>
+            <p>Cross-industry FaceID identity platform — multi-tenant, multi-environment, documented end to end.</p>
+            <p class="tags">Next.js · tRPC · Prisma · Azure · Redis</p>
+          </li>
+          <li class="file">
+            <p class="file__name">Computer-Vision ML Service</p>
+            <p>Real-time pose estimation &amp; movement classification, trained on 100M+ athlete data points; serves web + mobile apps.</p>
+            <p class="tags">TensorFlow · MediaPipe · FastAPI · Docker</p>
+          </li>
+          <li class="file">
+            <p class="file__name">Prediction-Market Trading Platform</p>
+            <p>Event-driven trading engine with sub-millisecond WebSocket order matching, LMSR market-making, concurrent markets.</p>
+            <p class="tags">Go · Kafka · Redis · PostgreSQL · Kubernetes</p>
+          </li>
+          <li class="file">
+            <p class="file__name">AI Search Visibility Auditor</p>
+            <p>Crawls a site, simulates how an LLM answer engine reads it, returns prioritized copy-paste fixes.</p>
+            <p class="tags">Next.js · Anthropic · Stripe</p>
+          </li>
+          <li class="file">
+            <p class="file__name">trpc-logger <span class="badge">open source</span></p>
+            <p>Published npm package adding logging middleware to tRPC procedures. <a href="https://github.com/dillondrobena/trpc-logger" target="_blank" rel="noopener">View on GitHub »</a></p>
+            <p class="tags">TypeScript · npm</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="window" id="win-stack" data-title="Tech Stack" data-w="500" hidden role="dialog" aria-label="Tech Stack">
+      <div class="title">
+        <span class="title__name"><span class="title__ico">🧰</span> Tech Stack</span>
+        <span class="title__btns">
+          <button class="tb" data-act="min" aria-label="Minimize">_</button>
+          <button class="tb" data-act="max" aria-label="Maximize">▢</button>
+          <button class="tb tb--x" data-act="close" aria-label="Close">✕</button>
+        </span>
+      </div>
+      <div class="body">
+        <table class="props">
+          <tr><th>Everyday</th><td>TypeScript, Next.js, React Native (Expo), tRPC, Prisma, Node.js</td></tr>
+          <tr><th>Backend</th><td>Go, gRPC, NestJS, FastAPI, .NET Core, PostgreSQL, Redis, Kafka</td></tr>
+          <tr><th>AI / ML</th><td>TensorFlow, MediaPipe, OpenCV, scikit-learn, LLMs (Anthropic)</td></tr>
+          <tr><th>Infra</th><td>Docker, Kubernetes, Azure, Turborepo, CI/CD</td></tr>
+          <tr><th>Past life</th><td>C, C++, MATLAB, VxWorks (real-time radar)</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="window" id="win-contact" data-title="Contact" data-w="440" hidden role="dialog" aria-label="Contact">
+      <div class="title">
+        <span class="title__name"><span class="title__ico">✉️</span> Contact</span>
+        <span class="title__btns">
+          <button class="tb" data-act="min" aria-label="Minimize">_</button>
+          <button class="tb" data-act="max" aria-label="Maximize">▢</button>
+          <button class="tb tb--x" data-act="close" aria-label="Close">✕</button>
+        </span>
+      </div>
+      <div class="body">
+        <p>I'm looking for a fully remote engineering role, preferably at a smaller product team. Email is the best way to reach me:</p>
+        <p><a class="big-link" href="mailto:dillon.drobena@gmail.com">dillon.drobena@gmail.com</a></p>
+        <div class="btn-row">
+          <a class="btn98" href="https://github.com/dillondrobena" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn98" href="https://stackoverflow.com/users/3998639/dillon-drobena" target="_blank" rel="noopener">Stack Overflow</a>
+          <a class="btn98" href="assets/Dillon_Drobena_Resume.pdf" target="_blank" rel="noopener">Open Résumé</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Breakout game -->
+    <section class="window" id="win-game" data-title="Breakout" data-w="420" hidden role="dialog" aria-label="Breakout game">
+      <div class="title">
+        <span class="title__name"><span class="title__ico">🧱</span> Breakout</span>
+        <span class="title__btns">
+          <button class="tb" data-act="min" aria-label="Minimize">_</button>
+          <button class="tb" data-act="max" aria-label="Maximize">▢</button>
+          <button class="tb tb--x" data-act="close" aria-label="Close">✕</button>
+        </span>
+      </div>
+      <div class="body body--game">
+        <div class="game-hud"><span>Score:&nbsp;<b id="g-score">0</b></span><span>Lives:&nbsp;<b id="g-lives">3</b></span></div>
+        <canvas id="g-canvas" width="384" height="300" tabindex="0" aria-label="Breakout playfield"></canvas>
+        <p class="game-msg" id="g-msg">Click the board or press Space to launch · ← → or mouse to move</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= TASKBAR ================= -->
+  <nav id="taskbar" class="taskbar" aria-label="Taskbar">
+    <button id="startBtn" class="start-btn" aria-haspopup="true" aria-expanded="false">
+      <span class="start-logo" aria-hidden="true"></span><b>Start</b>
+    </button>
+    <div id="startMenu" class="start-menu" hidden>
+      <div class="start-menu__rail"><span>Dillon&nbsp;Drobena</span></div>
+      <ul class="start-menu__list">
+        <li><button data-window="about"><span class="smi">🖥️</span> About Me</button></li>
+        <li><button data-window="work"><span class="smi">📁</span> Projects</button></li>
+        <li><button data-window="stack"><span class="smi">🧰</span> Tech Stack</button></li>
+        <li><button data-window="contact"><span class="smi">✉️</span> Contact</button></li>
+        <li class="start-menu__sep"></li>
+        <li class="has-sub">
+          <button class="sub-toggle" aria-haspopup="true" aria-expanded="false"><span class="smi">🎮</span> Games <span class="arrow">▸</span></button>
+          <ul class="submenu" hidden>
+            <li><button data-window="game"><span class="smi">🧱</span> Breakout</button></li>
+          </ul>
+        </li>
+        <li class="start-menu__sep"></li>
+        <li><button data-pdf="assets/Dillon_Drobena_Resume.pdf"><span class="smi">📄</span> Résumé.pdf</button></li>
+        <li><button data-link="https://github.com/dillondrobena"><span class="smi">🌐</span> GitHub</button></li>
+        <li><button data-link="https://stackoverflow.com/users/3998639/dillon-drobena"><span class="smi">🌐</span> Stack Overflow</button></li>
+        <li class="start-menu__sep"></li>
+        <li><button id="shutdown"><span class="smi">⏻</span> Shut Down…</button></li>
+      </ul>
+    </div>
+    <div id="tasks" class="tasks"></div>
+    <div class="tray"><span id="clock" class="clock">12:00 PM</span></div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
